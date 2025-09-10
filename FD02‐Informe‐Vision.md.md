@@ -1,7 +1,7 @@
 <center>
 
 [comment]: <img src="../media/logo-upt.png" style="width:1.088in;height:1.46256in" alt="escudo.png" />
-<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/16cf895b-023d-462a-9b90-7cc2d39a3c83" />
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/16cf895b-023d-462a-9b90-7cc2d39a3c83" />
 
 
 **UNIVERSIDAD PRIVADA DE TACNA**
