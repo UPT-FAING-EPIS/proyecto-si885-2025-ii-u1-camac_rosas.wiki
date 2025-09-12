@@ -32,8 +32,8 @@ class: lead
 
 ## ❗ Problemática
 
-- Telegram es un espacio de interacción masiva donde se comparten enlaces de múltiples redes sociales.  
-- Actualmente no existe una herramienta automatizada que responda:  
+- Los **grupos de Telegram** son espacios de interacción masiva donde se comparten enlaces de múltiples redes sociales.  
+- Actualmente no existe una herramienta automatizada que responda preguntas como:  
   - ¿Qué redes sociales se comparten más?  
   - ¿Quiénes son los usuarios más activos?  
   - ¿Qué tipo de contenido genera mayor interacción?  
@@ -58,60 +58,64 @@ Analizar el **uso de redes sociales a partir de los enlaces compartidos en grupo
 
 ## 🛠️ Tecnologías Utilizadas
 
-- **Python** 🐍 (Telethon, Pandas, Matplotlib, Seaborn, Requests)  
+- **Python** 🐍  
+  (Telethon, Pandas, Matplotlib, Seaborn, Requests)  
 - **APIs de Redes Sociales**  
-- **PostgreSQL** 🐘 (almacenamiento de datos)  
-- **Power BI** 📊 (visualización)  
+- **PostgreSQL** 🐘  
+  (almacenamiento estructurado de datos)  
+- **Power BI** 📊  
+  (visualización de resultados)  
 
 ---
 
 ## 📡 Metodología
 
 1. **Conexión a Telegram** con Telethon.  
-2. **Extracción de enlaces** y detección de red social.  
+2. **Extracción de enlaces** y detección de la red social.  
 3. **Procesamiento y limpieza** de datos.  
 4. **Análisis de patrones** de uso y tendencias.  
-5. **Visualización en Power BI** con dashboards interactivos.  
+5. **Visualización en Power BI** mediante dashboards interactivos.  
 
 ---
 
 ## 📊 Ejemplo de Visualizaciones
 
-- Gráfico de barras → enlaces por red social.  
-- Gráfico de líneas → evolución temporal de enlaces.  
-- Ranking → usuarios más activos.  
-- Heatmap → actividad por horas.  
+- 📊 Gráfico de barras → cantidad de enlaces por red social.  
+- 📈 Gráfico de líneas → evolución de enlaces compartidos en el tiempo.  
+- 🏆 Ranking → usuarios más activos compartiendo contenido.  
+- 🔥 Heatmap → actividad por hora del día.  
 
 ---
 
 ## 🚀 Resultados Esperados
 
-- Identificar redes sociales más compartidas.  
-- Detectar usuarios más influyentes.  
-- Encontrar patrones de uso y horarios de mayor actividad.  
+- Identificación de redes sociales más compartidas.  
+- Detección de usuarios más influyentes.  
+- Patrones de uso y horarios de mayor actividad.  
 - Dashboard interactivo para análisis exploratorio.  
 
 ---
 
 ## 📌 Roadmap Futuro
 
-- Analizar múltiples grupos de Telegram.  
-- Clasificar el tipo de contenido compartido.  
-- Incluir análisis de sentimiento.  
-- Automatizar la actualización de datos en tiempo real.  
+- Ampliar el análisis a múltiples grupos de Telegram.  
+- Clasificar el tipo de contenido (videos, imágenes, artículos).  
+- Incorporar análisis de sentimiento.  
+- Automatizar la recolección y actualización de datos en tiempo real.  
 
 ---
 
 ## 📎 Enlace al Dashboard
 
-🔗 [Acceder al Dashboard en Power BI](https://app.powerbi.com/) *(se añadirá el link final una vez publicado)*  
+🔗 [Acceder al Dashboard en Power BI](https://app.powerbi.com/)  
+*(se añadirá el link final una vez publicado)*  
 
 ---
 
 ## ✅ Conclusiones
 
-- El sistema permitirá analizar **de manera eficiente** el uso de redes sociales en grupos de Telegram.  
-- Generará valor académico y facilitará la toma de decisiones basada en datos.  
+- El sistema permitirá analizar de manera **eficiente** el uso de redes sociales en grupos de Telegram.  
+- Generará **valor académico** y facilitará la toma de decisiones basada en datos.  
 
 ---
 
