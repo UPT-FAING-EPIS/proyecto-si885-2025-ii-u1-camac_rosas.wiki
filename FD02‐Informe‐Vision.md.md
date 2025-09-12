@@ -96,7 +96,7 @@ Se compone de dos vistas principales:
 ---
 
 ## 📎 Dashboard
-🔗 [Acceder al Dashboard en Power BI](https://app.powerbi.com/) *(se añadirá el link final una vez publicado)*  
+🔗 [Acceder al Dashboard en Power BI](https://app.powerbi.com/links/gNIOPG1llZ?ctid=b6b466ee-468d-4011-b9fc-fbdcf82ac90a&pbi_source=linkShare) *(se añadirá el link final una vez publicado)*  
 
 ---
 
