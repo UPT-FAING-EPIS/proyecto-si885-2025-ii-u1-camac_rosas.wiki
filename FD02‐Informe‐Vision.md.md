@@ -1,129 +1,115 @@
----
-marp: true
-paginate: true
-theme: default
-class: lead
----
+# 📊 SocialScope
+Bienvenido al repositorio del sistema **SocialScope**, un proyecto de Inteligencia de Negocios orientado al **análisis de uso de redes sociales en grupos de Telegram**.  
 
-<!-- Portada -->
-<center>
+El sistema permite **extraer, procesar y visualizar información** de enlaces compartidos en Telegram, identificando patrones de comportamiento, usuarios más activos y tendencias de interacción.  
 
-<img width="200" height="200" alt="logo-upt" src="https://github.com/user-attachments/assets/16cf895b-023d-462a-9b90-7cc2d39a3c83" />
-
-# **UNIVERSIDAD PRIVADA DE TACNA**
-
-### Facultad de Ingeniería  
-### Escuela Profesional de Ingeniería de Sistemas  
+Está diseñado para **analistas de datos, docentes y estudiantes**, con un enfoque académico y de apoyo a la toma de decisiones.
 
 ---
 
-# **Proyecto de Inteligencia de Negocios**
-
-## *Análisis de Uso de Redes Sociales en Grupos de Telegram*
-
-**Curso:** Inteligencia de Negocios  
-**Docente:** Mag. Patrick Cuadros Quiroga  
-
-**Integrantes:**  
-- César Nikolas Camac Meléndez  
-- Jefferson Rosas Chambilla  
-
----
-
-## ❗ Problemática
-
-- Los **grupos de Telegram** son espacios de interacción masiva donde se comparten enlaces de múltiples redes sociales.  
-- Actualmente no existe una herramienta automatizada que responda preguntas como:  
-  - ¿Qué redes sociales se comparten más?  
-  - ¿Quiénes son los usuarios más activos?  
-  - ¿Qué tipo de contenido genera mayor interacción?  
+## 📖 Tabla de Contenidos
+- [📌 Descripción General](#-descripción-general)  
+- [👥 Roles del Sistema](#-roles-del-sistema)  
+- [⚙️ Funcionalidades Principales](#️-funcionalidades-principales)  
+- [🛠️ Tecnologías Utilizadas](#-tecnologías-utilizadas)  
+- [📡 Metodología](#-metodología)  
+- [📊 Ejemplo de Visualizaciones](#-ejemplo-de-visualizaciones)  
+- [🚀 Resultados Esperados](#-resultados-esperados)  
+- [📌 Roadmap Futuro](#-roadmap-futuro)  
+- [📎 Dashboard](#-dashboard)  
+- [✅ Conclusiones](#-conclusiones)  
+- [💡 Recomendaciones](#-recomendaciones)  
 
 ---
 
-## 🎯 Objetivo General
+## 📌 Descripción General
+El sistema **SocialScope** centraliza el análisis de la actividad en grupos de Telegram.  
+Su objetivo es **detectar tendencias de uso de redes sociales**, clasificar enlaces y proporcionar una visión integral de la interacción digital.  
 
-Analizar el **uso de redes sociales a partir de los enlaces compartidos en grupos de Telegram**, identificando patrones de comportamiento, usuarios más activos y tendencias de interacción.  
+Se compone de dos vistas principales:
+- **Panel de Usuario Analista** → Visualización de dashboards interactivos.  
+- **Panel de Desarrollo** → Extracción y procesamiento de datos mediante Python y PostgreSQL.  
 
 ---
 
-## ✅ Objetivos Específicos
+## 👥 Roles del Sistema
+👤 **Usuario Analista**
+- Visualizar métricas de redes sociales compartidas.  
+- Interpretar resultados a través de Power BI.  
+- Identificar usuarios más activos y patrones de uso.  
 
-- Identificar enlaces compartidos en un grupo de Telegram.  
-- Clasificarlos según la red social de destino.  
-- Obtener métricas relevantes (likes, fecha, comentarios).  
-- Analizar a los usuarios más activos.  
-- Visualizar resultados con dashboards interactivos en **Power BI**.  
+🛠️ **Desarrollador / Investigador**
+- Configurar conexión con Telegram mediante la API.  
+- Procesar y limpiar datos extraídos.  
+- Mantener la base de datos y dashboards.  
+
+---
+
+## ⚙️ Funcionalidades Principales
+✅ **Extracción de Datos** → Obtención automática de mensajes con enlaces desde Telegram.  
+✅ **Clasificación de Enlaces** → Detección de la red social de destino (Facebook, Instagram, TikTok, Twitter/X, YouTube, etc.).  
+✅ **Obtención de Métricas** → Likes, comentarios, fecha de publicación.  
+✅ **Análisis de Usuarios** → Ranking de los más activos.  
+✅ **Dashboards Interactivos** → Visualización de resultados en Power BI.  
 
 ---
 
 ## 🛠️ Tecnologías Utilizadas
-
-- **Python** 🐍  
-  (Telethon, Pandas, Matplotlib, Seaborn, Requests)  
-- **APIs de Redes Sociales**  
-- **PostgreSQL** 🐘  
-  (almacenamiento estructurado de datos)  
-- **Power BI** 📊  
-  (visualización de resultados)  
+- **Python** 🐍 → Extracción y análisis de datos (`telethon`, `pandas`, `matplotlib`, `seaborn`).  
+- **APIs de Redes Sociales** → Datos adicionales de interacción.  
+- **PostgreSQL** 🐘 → Almacenamiento estructurado.  
+- **Power BI** 📊 → Dashboards interactivos.  
 
 ---
 
 ## 📡 Metodología
-
-1. **Conexión a Telegram** con Telethon.  
-2. **Extracción de enlaces** y detección de la red social.  
-3. **Procesamiento y limpieza** de datos.  
-4. **Análisis de patrones** de uso y tendencias.  
-5. **Visualización en Power BI** mediante dashboards interactivos.  
+1️⃣ **Conexión a Telegram** mediante `telethon`.  
+2️⃣ **Extracción de enlaces** y metadatos.  
+3️⃣ **Procesamiento de datos** (limpieza, normalización).  
+4️⃣ **Análisis de patrones** (frecuencia, usuarios, redes sociales).  
+5️⃣ **Visualización** en Power BI.  
 
 ---
 
 ## 📊 Ejemplo de Visualizaciones
-
-- 📊 Gráfico de barras → cantidad de enlaces por red social.  
-- 📈 Gráfico de líneas → evolución de enlaces compartidos en el tiempo.  
-- 🏆 Ranking → usuarios más activos compartiendo contenido.  
-- 🔥 Heatmap → actividad por hora del día.  
+- 📊 **Gráfico de barras** → Enlaces por red social.  
+- 📈 **Gráfico de líneas** → Evolución temporal de publicaciones.  
+- 🏆 **Ranking** → Usuarios más activos.  
+- 🔥 **Mapa de calor** → Actividad por hora del día.  
 
 ---
 
 ## 🚀 Resultados Esperados
-
-- Identificación de redes sociales más compartidas.  
-- Detección de usuarios más influyentes.  
-- Patrones de uso y horarios de mayor actividad.  
-- Dashboard interactivo para análisis exploratorio.  
+- Redes sociales más compartidas en grupos de Telegram.  
+- Perfiles de los usuarios más influyentes.  
+- Patrones de uso y horarios de mayor interacción.  
+- Herramienta visual y académica para análisis exploratorio.  
 
 ---
 
 ## 📌 Roadmap Futuro
-
-- Ampliar el análisis a múltiples grupos de Telegram.  
-- Clasificar el tipo de contenido (videos, imágenes, artículos).  
-- Incorporar análisis de sentimiento.  
-- Automatizar la recolección y actualización de datos en tiempo real.  
+- Ampliar análisis a múltiples grupos.  
+- Clasificar tipos de contenido (videos, imágenes, artículos).  
+- Implementar análisis de sentimiento.  
+- Actualización automática de datos en tiempo real.  
 
 ---
 
-## 📎 Enlace al Dashboard
-
-🔗 [Acceder al Dashboard en Power BI](https://app.powerbi.com/)  
-*(se añadirá el link final una vez publicado)*  
+## 📎 Dashboard
+🔗 [Acceder al Dashboard en Power BI](https://app.powerbi.com/) *(se añadirá el link final una vez publicado)*  
 
 ---
 
 ## ✅ Conclusiones
-
-- El sistema permitirá analizar de manera **eficiente** el uso de redes sociales en grupos de Telegram.  
-- Generará **valor académico** y facilitará la toma de decisiones basada en datos.  
+- SocialScope facilita un **análisis integral y automatizado** del uso de redes sociales en Telegram.  
+- Aporta valor académico y práctico, generando conocimiento útil para la comunidad universitaria.  
 
 ---
 
 ## 💡 Recomendaciones
-
-- Ampliar el análisis a más grupos y contenidos.  
-- Implementar actualizaciones automáticas de datos.  
-- Integrar análisis de sentimiento en futuras versiones.  
+- Extender el alcance a más grupos y plataformas.  
+- Integrar técnicas de minería de texto y análisis de sentimiento.  
+- Optimizar la recolección de datos para lograr escalabilidad.  
 
 ---
 
